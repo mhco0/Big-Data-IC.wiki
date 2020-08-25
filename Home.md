@@ -1,6 +1,6 @@
 # Diário de Pesquisa 
 
-## Reunião 20-08-2020 (NF,MO,PF)
+## 20-08-2020 Reunião (NF,MO,PF)
 - Apresentação de NF sobre mergeable data sketches para estatísticas de ordem
 - Discussão sobre objetivos do projeto
 
