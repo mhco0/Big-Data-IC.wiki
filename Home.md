@@ -1,1 +1,13 @@
-Welcome to the Big-Data-IC wiki!
+# Diário de Pesquisa 
+
+## Reunião 20-08-2020 (NF,MO,PF)
+- Apresentação de NF sobre mergeable data sketches para estatísticas de ordem
+- Discussão sobre objetivos do projeto
+
+### Todo
+- MO: Leitura de [1]
+- Criar repo GitHub
+- Marcar próxima reunião para 1a. semana de Setembro
+
+### Bib
+[1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.54361)
