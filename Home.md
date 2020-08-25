@@ -4,7 +4,7 @@
 - Apresentação de NF sobre mergeable data sketches para estatísticas de ordem
 - Discussão sobre objetivos do projeto
 
-### Todo
+### To do
 - MO: Leitura de [1]
 - Criar repo GitHub
 - Marcar próxima reunião para 1a. semana de Setembro
