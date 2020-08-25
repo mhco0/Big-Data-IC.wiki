@@ -10,4 +10,4 @@
 - Marcar próxima reunião para 1a. semana de Setembro
 
 ### Bib
-[1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.54361)
+[1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
