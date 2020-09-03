@@ -14,6 +14,9 @@
 - Analise do algoritmo citado acima, sua corretude e complexidade.
 
 ### To do
+- NF: Compartilhar as notas do Jelani Nelson
+- PF: Compartilhar as notas de aula.
+- MO: Revisar as notas e compreender as contas principais.
 - MO: Implementações simples para testar o algoritmo principal e seus variantes.
 - MO: Leitura de [2] e [3].
 
