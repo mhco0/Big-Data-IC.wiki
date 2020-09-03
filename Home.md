@@ -12,11 +12,15 @@
 ## 03-09-2020 Reunião (NF,MO,PF)
 - Apresentação do algoritmo de Morris. 
 - Analise do algoritmo citado acima, sua corretude e complexidade.
+
+### To do
 - MO: Implementações simples para testar o algoritmo principal e seus variantes.
 - MO: Leitura de [2] e [3].
 
 
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
+
 [2] [CS 229r: Algorithms for Big Data Lecture 1 , prof Jenali Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec1.pdf)
+
 [3] [Estruturas de Dados para Analise Interativa de Big Data no Modelo Streaming](https://github.com/mhco0/Big-Data-IC/blob/master/research/IC_Algoritmos_Big_Data.pdf)
