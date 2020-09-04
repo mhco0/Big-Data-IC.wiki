@@ -1,14 +1,5 @@
 # Diário de Pesquisa 
 
-## 20-08-2020 Reunião (NF,MO,PF)
-- Apresentação de NF sobre mergeable data sketches para estatísticas de ordem.
-- Discussão sobre objetivos do projeto.
-
-### To do
-- MO: Leitura de [1].
-- Criar repositório GitHub.
-- Marcar próxima reunião para 1ª. semana de Setembro.
-
 ## 03-09-2020 Reunião (NF,MO,PF)
 - Apresentação do algoritmo de Morris. 
 - Analise do algoritmo citado acima, sua corretude e complexidade.
@@ -19,6 +10,16 @@
 - MO: Revisar as notas e compreender as contas principais.
 - MO: Implementações simples para testar o algoritmo principal e seus variantes.
 - MO: Leitura de [2] e [3].
+
+
+## 20-08-2020 Reunião (NF,MO,PF)
+- Apresentação de NF sobre mergeable data sketches para estatísticas de ordem.
+- Discussão sobre objetivos do projeto.
+
+### To do
+- MO: Leitura de [1].
+- Criar repositório GitHub.
+- Marcar próxima reunião para 1ª. semana de Setembro.
 
 
 ### Bib
