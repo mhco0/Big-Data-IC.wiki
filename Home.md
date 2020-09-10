@@ -20,6 +20,15 @@
 - MO: Implementações simples para testar o algoritmo principal e seus variantes.
 - MO: Leitura de [2] e [3].
 
+## 10-09-2020 Reunião (NF,MO,PF)
+- Revisão do algoritmo de Morris. 
+- Revisão das leituras passadas da semana.
+
+### To do
+- NF: Compartilhar as notas para a próxima semana.
+- MO: Ler e compreender as notas.
+- MO: Mostrar uma implementação de Morris sem o delta fixo.
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
