@@ -26,12 +26,23 @@
 
 ### To do
 - NF: Compartilhar as notas para a próxima semana.
-- MO: Ler e compreender as notas.
+- MO: Ler e compreender as notas [4] e [5].
 - MO: Mostrar uma implementação de Morris sem o delta fixo.
+
+## 21-09-2020 Reunião (NF,MO,PF)
+- Revisão do que foi visto em [4] e [5], a ideia geral do algoritmo de FM.
+
+### To do
+- MO: Implementação simples do algoritmo visto em [4] e [5] (se possível até o dia 24-09-2020).
+- NF: Revisão dos cálculos do algoritmo de FM em [4] e a razão do termo '1/2' na aproximação.
 
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
-[2] [CS 229r: Algorithms for Big Data Lecture 1 , prof Jenali Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec1.pdf)
+[2] [CS 229r: Algorithms for Big Data Lecture 1, prof Jelani Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec1.pdf)
 
 [3] [Estruturas de Dados para Analise Interativa de Big Data no Modelo Streaming](https://github.com/mhco0/Big-Data-IC/blob/master/research/IC_Algoritmos_Big_Data.pdf)
+
+[4] [CS 229r : Algorithms for Big Data Lecture 2, prof Jelani Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec2.pdf)
+
+[5] [Data Stream Lectures, Dartmouth Cap.2](https://github.com/mhco0/Big-Data-IC/blob/master/research/data-streams-lecnotes.pdf)
