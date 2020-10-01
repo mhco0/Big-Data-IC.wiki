@@ -36,6 +36,14 @@
 - MO: Implementação simples do algoritmo visto em [4] e [5] (se possível até o dia 24-09-2020).
 - NF: Revisão dos cálculos do algoritmo de FM em [4] e a razão do termo '1/2' na aproximação.
 
+## 01-10-2020 Reunião (NF,MO,PF)
+- Prova das equações de aula do professor Jelani Nelson.
+- Estudo da ideia geral da constante usada no algoritmo de FM não idealizado e refinado.
+- Liberação do arquivo [6] para o estudo de funções k-wise independentes. 
+
+### To do
+- MO: Continuar implementação do algoritmo visto em [4] e [5].
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
@@ -46,3 +54,5 @@
 [4] [CS 229r : Algorithms for Big Data Lecture 2, prof Jelani Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec2.pdf)
 
 [5] [Data Stream Lectures, Dartmouth Cap.2](https://github.com/mhco0/Big-Data-IC/blob/master/research/data-streams-lecnotes.pdf)
+
+[6] [k-wise Independent Hashing and Applications](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec5.pdf)
