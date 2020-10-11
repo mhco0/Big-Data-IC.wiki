@@ -44,6 +44,14 @@
 ### To do
 - MO: Continuar implementação do algoritmo visto em [4] e [5].
 
+## 08-10-2020 Reunião (NF,MO,PF)
+- Apresentação da implementação do algoritmo de FM feito por MO.
+- Visualização das novas notas do Jelani Nelson ([7]).
+- Revisão dos cálculos do algoritmo.
+
+### To do
+- MO: Ler as notas em [7] e corrigir alguns erros de implementação.
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
@@ -56,3 +64,5 @@
 [5] [Data Stream Lectures, Dartmouth Cap.2](https://github.com/mhco0/Big-Data-IC/blob/master/research/data-streams-lecnotes.pdf)
 
 [6] [k-wise Independent Hashing and Applications](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec5.pdf)
+
+[7] [Prof Jelani Nelson new notes](https://github.com/mhco0/Big-Data-IC/blob/master/research/notes.pdf)
