@@ -52,6 +52,19 @@
 ### To do
 - MO: Ler as notas em [7] e corrigir alguns erros de implementação.
 
+## 15-10-2020 Reunião (NF,MO,PF)
+- Apresentação do modelo de Linear Sketch
+- Apresentação e uso do modelo de Linear Sketch para o algoritmo do Tug-of-War Sketch.
+
+### To do
+- MO: Leitura do capítulo 7 e tópico 6.1 das notas de aula de Dartmouth [5].
+
+## 22-10-2020 Reunião (NF,MO,PF)
+- Prova dos cálculos apresentados no algoritmo da aula passada e uma revisão na logica do mesmo.
+
+### To do
+- MO: Fazer uma implementação do algoritmo mostrado nas notas de aula e revisar o que foi mostrado. 
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
