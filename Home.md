@@ -63,7 +63,13 @@
 - Prova dos cálculos apresentados no algoritmo da aula passada e uma revisão na logica do mesmo.
 
 ### To do
-- MO: Fazer uma implementação do algoritmo mostrado nas notas de aula e revisar o que foi mostrado. 
+- MO: Fazer uma implementação do algoritmo mostrado nas notas de aula e revisar o que foi mostrado.
+
+## 29-10-2020 Reunião (NF,MO,PF)
+- Apresentação do código feito por MO para os algoritmos do Tug-Of-War [Plus/Plus Plus].
+
+### To do
+- MO: Leitura e implementação do algoritmo da seção 4.1 de [8].
 
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
@@ -79,3 +85,5 @@
 [6] [k-wise Independent Hashing and Applications](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec5.pdf)
 
 [7] [Prof Jelani Nelson new notes](https://github.com/mhco0/Big-Data-IC/blob/master/research/notes.pdf)
+
+[8] [Chapter 4: Summaries for Ordered Data](http://dimacs.rutgers.edu/~graham/ssbd/ssbd4.pdf)
