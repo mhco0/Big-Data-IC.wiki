@@ -71,6 +71,12 @@
 ### To do
 - MO: Leitura e implementação do algoritmo da seção 4.1 de [8].
 
+## 05-11-2020 Reunião (NF,MO,PF)
+- Discussão do algoritmo do Q-Digest e apresentação da implementação feita por MO.
+
+### To do
+- MO: Adicionar o uso do buffer para os casos específicos do algoritmo e a leitura da seção 4.2 de [8]. 
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
