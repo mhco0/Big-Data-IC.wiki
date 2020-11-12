@@ -75,7 +75,14 @@
 - Discussão do algoritmo do Q-Digest e apresentação da implementação feita por MO.
 
 ### To do
-- MO: Adicionar o uso do buffer para os casos específicos do algoritmo e a leitura da seção 4.2 de [8]. 
+- MO: Adicionar o uso do buffer para os casos específicos do algoritmo e a leitura da seção 4.2 de [8].
+
+## 12-11-2020 Reunião (NF,MO,PF)
+- MO: Apresentação da implementação do algoritmo Q-Digest.
+- PF: Apresentação do algoritmo GK da seção 4.2 de [8].
+
+### To do 
+- MO,PF,NF : Revisão do algoritmo GK da seção 4.2 de [8] e verificar os conceitos abordados. 
 
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
