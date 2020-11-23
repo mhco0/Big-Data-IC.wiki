@@ -84,6 +84,13 @@
 ### To do 
 - MO,PF,NF : Revisão do algoritmo GK da seção 4.2 de [8] e verificar os conceitos abordados. 
 
+## 19-11-2020 Reunião (NF,MO,PF)
+- Discussão do algoritmo GK, e revisão dos conceitos matemáticos abordados.
+- Parte dos conceitos da aula de [8] não aparentavam estar sendo atendidos, então foi necessário fazer uma nova pesquisa sobre o algoritmo.
+
+### To do
+- MO,PF,NF : Reler novas notas sobre GK e procurar a o paper do algoritmo original.
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
