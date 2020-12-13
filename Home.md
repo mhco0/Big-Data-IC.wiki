@@ -91,6 +91,19 @@
 ### To do
 - MO,PF,NF : Reler novas notas sobre GK e procurar a o paper do algoritmo original.
 
+### 4-12-2020 Reunião (MO,PF)
+- Apresentação do código feito por MO sobre o algoritmo GK.
+
+### To do
+- MO,PF,NF : Leitura do algoritmo KLL apresentado em [8].
+- MO : Busca e leitura sobre unidades de teste em c++.
+
+### 10-12-2020 Reunião (NF,MO,PF)
+- Apresentação e provas matemáticas do algoritmo KLL.
+
+### To do
+- MO : Implementação do algoritmo KLL.
+
 ### Bib
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
