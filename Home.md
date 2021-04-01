@@ -123,6 +123,7 @@
 - MO : Melhoria dos testes, buscar ter melhores dúvidas sobre os problemas e saber o que se perguntar eficientemente de uma algoritmo e realizar os gráficos propostos, além de mudar a entrada com diferentes distribuições. 
 
 ### Bib
+
 [1] [Babcock et al. Models and Issues in Data Streams](https://dl.acm.org/doi/10.1145/543613.543615)
 
 [2] [CS 229r: Algorithms for Big Data Lecture 1, prof Jelani Nelson](https://github.com/mhco0/Big-Data-IC/blob/master/research/lec1.pdf)
@@ -138,3 +139,5 @@
 [7] [Prof Jelani Nelson new notes](https://github.com/mhco0/Big-Data-IC/blob/master/research/notes.pdf)
 
 [8] [Chapter 4: Summaries for Ordered Data](http://dimacs.rutgers.edu/~graham/ssbd/ssbd4.pdf)
+
+[9] [W Noble. A Quick Guide to Organizing Computational Biology Projects](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2709440/)
