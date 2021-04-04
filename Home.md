@@ -3,7 +3,7 @@
 ## 1-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos novos experimentos com a quantile quadtree.
 - NF : Apresentação de como discretizar os pontos de uma resolução.
-- PF : Apresentação da ferramenta [gprof](https://www.tutorialspoint.com/unix_commands/gprof.htm) e [FlameGraph](https://github.com/brendangregg/FlameGraph) para a analise dos experimentos.
+- PF : Apresentação da ferramenta [gprof](https://ftp.gnu.org/old-gnu/Manuals/gprof-2.9.1/html_mono/gprof.html) e [FlameGraph](https://github.com/brendangregg/FlameGraph) para a analise dos experimentos.
 
 ### To do
 - MO : Voltar a preencher o diário de pesquisa.
