@@ -1,5 +1,15 @@
 # Diário de Pesquisa 
 
+## 5-04-2021 Reunião (NF, MO, PF)
+- MO : Apresentação do uso das ferramentas propostas na reunião do dia 1/04/2021.
+
+### To do
+- MO : Focar em uma atividade, ao invés de ficar fazendo varias coisas ao mesmo tempo.
+- MO : Finalizar os testes de unidade e de correção.
+- MO : Integrar o código otimizado da quantile quadtree na master e ai sim tentar melhorar o desempenho.
+- MO : Tirar a criação do novo objeto do ponto na recursão.
+- MO : Tentar aplicar o [FlameGraph](https://github.com/brendangregg/FlameGraph) usando o outro esquema de execução. 
+
 ## 1-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos novos experimentos com a quantile quadtree.
 - NF : Apresentação de como discretizar os pontos de uma resolução.
