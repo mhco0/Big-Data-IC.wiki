@@ -1,5 +1,16 @@
 # Diário de Pesquisa 
 
+## 12-04-2021 Reunião (NF, MO, PF)
+- MO : Apresentação do profiler usado no Gk e no KLL dentro da Quantile Quadtree.
+
+### To do
+- MO: Separar os testes de construção e consulta para do profiler.
+- MO: Fixar a semente do gerador aleatório  nos testes relacionados do profiler.
+- MO: Remover as flags de otimização na fase de compilação.
+- MO: Tentar transformar a chamada da região de busca em algo iterativo, criando uma função de change box para os bounds do pai, podendo assim subir e descer como na recursão facilmente.
+- MO: Reformular os nomes das funções setters/getters, o polimorfismo nesse caso não é uma boa prática.
+- MO: Otimizar o código onde for possível, e provar porque a mudança feita foi uma melhoria.  
+
 ## 5-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação do uso das ferramentas propostas na reunião do dia 1/04/2021.
 
