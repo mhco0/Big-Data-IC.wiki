@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+## 19-04-2021 Reunião (NF, MO, PF)
+- MO : Apresentação do profiler usando a nova implementação do Q_Digest e a melhora apresentada.
+
+### To do
+- MO : Rodar os dois modelos principais de geração de stream atuais (a das cidades e a uniforme) com diferentes tamanhos de stream e plotar a relação entre o tamanho da stream vs tempo de construção, tempo de consulta e memória usada para cada um dos quantile sketchs.
+- MO : Fazer a apresentação dos resultados e de como isso foi feito pela semana de forma mais visual (.ex : power point), lembre-se que as pessoas tem pouco tempo, mostre somente o que é mais interessante. 
+
 ## 12-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação do profiler usado no Gk e no KLL dentro da Quantile Quadtree.
 
