@@ -1,5 +1,14 @@
 # Diário de Pesquisa 
 
+## 27-04-2021 Reunião (NF, MO, PF)
+- MO : Apresentação do slide proposto na reunião do dia 19-04-2021, mostrando todos os resultados pedidos.
+
+### To do
+- MO : Aumentar o tamanho das streams usadas, chegando a ordem de 10 à 100 milhões.
+- MO : Criar um código a parte para calcular os ranks reais das streams usadas na força bruta e comparar a reposta que a quantile quadtree da, e plotar tudo isso em um novo gráfico.
+- MO : Alterar o gráfico das consultas para mostrar também o desvido padrão do tempo de cada consulta.
+- PF : Fazer a mesma bateria de testes para a sua implementação da quantile quadtree, e comparar com os gráficos apresentados.
+
 ## 19-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação do profiler usando a nova implementação do Q_Digest e a melhora apresentada.
 
