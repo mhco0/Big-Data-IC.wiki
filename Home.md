@@ -1,5 +1,15 @@
 # Diário de Pesquisa 
 
+## 10-05-2021 Reunião (NF, MO, PF)
+- MO : Apresentação do slide proposto na reunião do dia 27-04-2021, mostrando os resultados da comparação de ranks, o comportamento do código com o uso do método de cidades com o tamanho da stream aumentada.
+
+### To do
+- MO : Corrigir o bug apresentado na query do QDigest e mudar a implementação do DCS.
+- MO : Modificar o gráfico do desvio padrão das consultas para ele aparecer junto ao de tempo de consulta.
+- MO : Corrigir os seguintes nomes : (construct time -> construction time), (deep -> depth)
+- MO : Aumentar os pontos intermediarios que aparecem no gráfico para mostrar o comportamento linear que queremos observar. Para melhorar essa análise, seria bom utilizar uma unica stream de 10^7 elementos e salvar nos testes os pontos importantes (ex: quando a stream chegar a 10^6, 5 * 10^6, etc).
+- MO : Quando a escala em algum eixo ficar bem pequena, colocar os dados na forma logaritmica.
+
 ## 27-04-2021 Reunião (NF, MO, PF)
 - MO : Apresentação do slide proposto na reunião do dia 19-04-2021, mostrando todos os resultados pedidos.
 
