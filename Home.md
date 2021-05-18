@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+## 17-05-2021 Reunião (NF, MO, PF)
+- MO : Apresentação dos slides do que foi proposto na reunião do dia 10-05-2021, mostrando o código do que foi atualizado e a correção dos bugs com o uso do [Valgrind](https://valgrind.org/) para verificar os leaks de memória.
+
+### To do
+- MO : Executar agora todos os algoritmos e os testes dos experimentos e mostrar os gráficos na próxima reunião.  
+
 ## 10-05-2021 Reunião (NF, MO, PF)
 - MO : Apresentação do slide proposto na reunião do dia 27-04-2021, mostrando os resultados da comparação de ranks, o comportamento do código com o uso do método de cidades com o tamanho da stream aumentada.
 
