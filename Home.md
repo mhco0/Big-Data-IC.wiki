@@ -1,5 +1,14 @@
 # Diário de Pesquisa 
 
+## 25-05-2021 Reunião (NF, MO, PF)
+- MO : Apresentação dos slides com os gráficos de tempo de consulta, tempo de update, tempo de construção da árvore, desvio padrão do tempo de consulta, e diferença entre os ranks reais e aproximados.
+
+### To do 
+- MO : Criar um gráfico box plot para representar as diferenças entre os ranks reais e ranks aproximados (erro relativo).
+- MO : Criar um gráfico de linhas para representar o erro acumulado das consultas a medida que o tamanho da stream vai aumentando.
+- MO : Usar somente as profundidades 5, 10 e 15 na quadtree, no entanto aumentar o tamanho da stream, também rodar os experimentos com os dados uniformes e deixar claro o método de geração, lembrar de contar os pontos à partir de uma stream de 100000, onde os dados são mais relevantes.
+- NF : Pedir acesso a uma máquina virtual no cin para rodar mais experimentos se possível.
+
 ## 17-05-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos slides do que foi proposto na reunião do dia 10-05-2021, mostrando o código do que foi atualizado e a correção dos bugs com o uso do [Valgrind](https://valgrind.org/) para verificar os leaks de memória.
 
