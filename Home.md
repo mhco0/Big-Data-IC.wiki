@@ -1,5 +1,13 @@
 # Diário de Pesquisa 
 
+## 31-05-2021 Reunião (NF, MO, PF)
+- MO : Discussão sobre o motivo o kernel ter finalizado o experimento do DCS para dados uniformes com tamanho de apenas 10^7 e profundidade 10 na quadtree.
+
+### To do 
+- MO : Dissecar o algoritmo do DCS novamente e verificar se não tem nenhum bug aparente. 
+- MO : Atualizar o código dos experimentos mais recentes no git e apresentar um README de como executá-los. 
+
+
 ## 25-05-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos slides com os gráficos de tempo de consulta, tempo de update, tempo de construção da árvore, desvio padrão do tempo de consulta, e diferença entre os ranks reais e aproximados.
 
