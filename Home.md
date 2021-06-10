@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+## 07-06-2021 Reunião (NF, MO, PF)
+- MO : Apresentação dos calculos teoricos do DCS 
+
+### To do 
+- MO : Verificar novamente se o algoritmo do DCS está correto e executar todos os testes do algoritmo para verificar se ta tudo ok.
+
 ## 31-05-2021 Reunião (NF, MO, PF)
 - MO : Discussão sobre o motivo o kernel ter finalizado o experimento do DCS para dados uniformes com tamanho de apenas 10^7 e profundidade 10 na quadtree.
 
