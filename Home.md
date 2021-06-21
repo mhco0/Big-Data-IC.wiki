@@ -1,5 +1,15 @@
 # Diário de Pesquisa 
 
+## 21-06-2021 Reunião (NF, MO, PF)
+- MO : Apresentação dos resultados os experimentos da quantile quadtree com todos os sketchs e os tipos diferentes de stream com altura da arvore 5 e 10,
+
+### To do 
+- MO : Rodar os experimentos com os sketchs apenas nas folhas.
+- MO : Usar o metodo do allocator ou um sizeof em cada estrutura para ver o tamanho exato de alocação da memoria e comparar o teste com o valgrid.
+- MO : Nos plots da distribuição usar a escala log no tempo de consulta.
+- MO : Nos experimentos de consulta plotar o desvio padrão.
+- MO : Terminar a documentação.
+
 ## 07-06-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos calculos teoricos do DCS 
 
