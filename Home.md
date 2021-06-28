@@ -1,6 +1,14 @@
 # Diário de Pesquisa 
 
 ## 21-06-2021 Reunião (NF, MO, PF)
+- MO : Apresentação dos resultados os experimentos da quantile quadtree com todos os sketchs e os tipos diferentes de stream com altura da arvore 5 e 10, para os casos com os sketchs apenas nas folhas e em todos os nós. Apresentação do avanço da documentação.
+
+### To do 
+- MO : Fazer os tutoriais de Qt e integrar a parte grafica com o backend desta estrutura
+- MO : Mostrar o erro relativo dos experimentos que ficou faltando
+- MO : Terminar a documentação.
+
+## 21-06-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos resultados os experimentos da quantile quadtree com todos os sketchs e os tipos diferentes de stream com altura da arvore 5 e 10,
 
 ### To do 
