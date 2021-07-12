@@ -1,5 +1,25 @@
 # Diário de Pesquisa 
 
+### 12-07-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da interface com a fonte de dados stream sendo um arquivo de configuração JSON. Remoção do pontos manuais na interface.
+
+## To do
+- MO : Fazer o zoom no canvas que ficou faltando.
+- MO : Quando ocorrer a escolha do sketch, os deve aparecer uma caixinha com os parâmetros do sketch escolhido.
+- MO : Mudar o nome "citys" para "cities".
+- MO : Mostrar o nível da quadtree à medida que ocorre a atualização dos dados. Com o usuario podendo pausar e consultar o estado da quadtree a qualquer momento. Procurar usar os timers do Qt para isso.
+- MO : Quando pegar o retângulo de dentro da quadtree, plotar as informações do sketch, quantos elementos tem no sketch, imprimir seu sumário.
+
+## 28-06-2021 Reunião (NF, MO, PF)
+- MO : Demonstração da interface inicial do projeto com o uso do Qt e finalização da documentação, só faltando revisão e ajuste.
+
+### To do
+- MO : Integrar modelo MVC na interface com o usuário. 
+- MO : Criar a geração dos pontos de uma stream, podendo pausar o feeding de dados.
+- MO : O Controlador se encarrega de cuidar dessa fonte de dados
+- MO : Remover a adição de pontos manuais.
+- MO : Poder fazer um zoom no canvas.
+
 ## 21-06-2021 Reunião (NF, MO, PF)
 - MO : Apresentação dos resultados os experimentos da quantile quadtree com todos os sketchs e os tipos diferentes de stream com altura da arvore 5 e 10, para os casos com os sketchs apenas nas folhas e em todos os nós. Apresentação do avanço da documentação.
 
