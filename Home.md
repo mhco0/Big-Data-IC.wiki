@@ -1,5 +1,16 @@
 # Diário de Pesquisa 
 
+### 19-07-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da nova interface com o data source da stream podendo ser feito por um arquivo de configuração JSON ou pela configuração de parametros dos métodos. Adição do zoom ao canvas. Ateração do nome "citys" para "cities". Inserido o nível da quadtree a medida que os pontos são adicionados ao modelo. Informações do sketch também são disponibilizadas na interface.
+
+## To do
+- MO : Deixar as bordas da quadtree mais cinzas.
+- MO : Adicionar uma flag para ativar ou desativar a visualização do nivel da quadtree.
+- MO : Mostrar o boxplot dos elementos de cada query junto a interface. [10]
+- MO : Deixar as queries vivas no canvas, podendo redimensionar os elementos da query e botar o boxplot dessa query na interface.
+- MO : Poder arrastar o mapa com o mouse.
+- MO : Usar as cores para colorir as areas de consulta e os sketchs. [11]
+
 ### 12-07-2021 Reunião (NF, MO, PF)
 - MO : Apresentação da interface com a fonte de dados stream sendo um arquivo de configuração JSON. Remoção do pontos manuais na interface.
 
@@ -267,3 +278,7 @@
 [8] [Chapter 4: Summaries for Ordered Data](http://dimacs.rutgers.edu/~graham/ssbd/ssbd4.pdf)
 
 [9] [W Noble. A Quick Guide to Organizing Computational Biology Projects](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2709440/)
+
+[10] [Qt Boxplot] (https://www.qcustomplot.com/index.php/demos/statisticaldemo)
+
+[11] [Color Brewer](https://colorbrewer2.org/#type=qualitative&scheme=Paired&n=12) 
