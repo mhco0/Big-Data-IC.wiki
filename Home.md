@@ -1,5 +1,14 @@
 # Diário de Pesquisa 
 
+### 26-07-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da da estilização nova da quadtree, adicionada a flag de ativar e desativar a visualização do nivel da quadtree e colorida as areas de consulta e dos skeths.
+
+## To do 
+- MO : Remover a flag e botar uma box de configurações para as possíveis visualizações como "Raw data", "Quadtree levels", "Heap map".
+- MO : Modificar o Widget do Canvas para uma Graphic scene, para poder dar suporte às queries dinâmicas que ficaram faltando.
+- MO : Boxplot ficou faltando.
+- MO : Movimentar o Canvas com o mouse.
+
 ### 19-07-2021 Reunião (NF, MO, PF)
 - MO : Apresentação da nova interface com o data source da stream podendo ser feito por um arquivo de configuração JSON ou pela configuração de parametros dos métodos. Adição do zoom ao canvas. Ateração do nome "citys" para "cities". Inserido o nível da quadtree a medida que os pontos são adicionados ao modelo. Informações do sketch também são disponibilizadas na interface.
 
