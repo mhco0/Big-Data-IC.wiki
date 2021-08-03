@@ -1,10 +1,18 @@
 # Diário de Pesquisa 
 
-### 26-07-2021 Reunião (NF, MO, PF)
-- MO : Apresentação da da estilização nova da quadtree, adicionada a flag de ativar e desativar a visualização do nivel da quadtree e colorida as areas de consulta e dos skeths.
+### 02-08-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da modificação da View com a nova funcionalidade, removida a flag, adicionados as opções de visualização, zoom otimizado e posicionamento de diversas queries.
 
 ## To do 
-- MO : Remover a flag e botar uma box de configurações para as possíveis visualizações como "Raw data", "Quadtree levels", "Heap map".
+- MO : Boxplot ficou faltando.
+- MO : Escrever os capitulos 3 e 4 do relatório final.
+
+
+### 26-07-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da estilização nova da quadtree, adicionada a flag de ativar e desativar a visualização do nivel da quadtree e colorida as areas de consulta e dos skeths.
+
+## To do 
+- MO : Remover a flag e botar uma box de configurações para as possíveis visualizações como "Raw data", "Quadtree levels", "Heat map".
 - MO : Modificar o Widget do Canvas para uma Graphic scene, para poder dar suporte às queries dinâmicas que ficaram faltando.
 - MO : Boxplot ficou faltando.
 - MO : Movimentar o Canvas com o mouse.
