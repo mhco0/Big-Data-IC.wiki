@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 09-08-2021 Reunião (NF, MO, PF)
+- MO : Apresentação final da interface visual do projeto e versão inicial do relatório.
+
+## To do 
+- MO : Mudar a cor da região de consulta amarela para uma cor mais escura.
+- MO : Escrever o relatório final.
+
 ### 02-08-2021 Reunião (NF, MO, PF)
 - MO : Apresentação da modificação da View com a nova funcionalidade, removida a flag, adicionados as opções de visualização, zoom otimizado e posicionamento de diversas queries.
 
