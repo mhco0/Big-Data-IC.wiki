@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 16-08-2021 Reunião (NF, MO, PF)
+- MO : Apresentação da parte inicial do desenvolvimento do relatório.
+
+## To do 
+- MO : Adicionar uma figura que represente como a nossa estrutura funciona para ser um estilo mais didático.
+- MO : Revisar os erros do relatório e fazer a devida correção.
+
 ### 09-08-2021 Reunião (NF, MO, PF)
 - MO : Apresentação final da interface visual do projeto e versão inicial do relatório.
 
