@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+### 14-10-2021 Reunião (NF, MO, PF)
+- NF, MO, PF : Retorno e apresentação da segunda parte da IC pela FACEP
+
+## To do
+- NF, MO, PF : Leitura do paper do PMQ [13]
+
 ### 20-09-2021 Reunião (NF, MO)
 - NF : Revisão do texto do relatório final
 - MO : Apresentação do novo modelo do relatório
@@ -329,3 +335,5 @@
 [11] [Color Brewer](https://colorbrewer2.org/#type=qualitative&scheme=Paired&n=12) 
 
 [12] [FPCubes] (https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=2cddf5ca06&attid=0.1&permmsgid=msg-f:1710814996595223910&th=17be092cd4782d66&view=att&disp=inline&realattid=f_ktj0vmyu0&saddbat=ANGjdJ-AWHrU1rrM6IzpKJcSdpAAOewDcArKIo1R6HrWtNL6_ZEebcySd54SWE360p_UUIoTues_nmY8f6KVkWAP_mZBUZB2hfz-3S4zhFu6XbnwDHx6J0C3tJLF2QXyvIF9w8v4tLdNNn0mI-Fx_ltcbm3D30bXwdcVlPMwN7qMtD88FUHH3QmGsqt-hK3OXDQULEklsBcD590Cv03UOVCoV-unir-l3yZDHKUhgeQGh6HYpqYgVQk6DY3dWBflzr-jUTdk2AUjYN8ukoWIWqbEtk-flmH3tge28uhzVSQgJoqwOWn-6lDSBy87BaibMCNDs-XcPcrz4SMFweSZj3H5u0lHr3XscTvxmF5fVtwNEHYGd4dazd0xC0zxAGhGtX0N0QLZTJxYcxX11rqTZbOd-AAstzW4pDwbvegO--CmrCl1sz145NPpA8nXFKIvWI-f3GnKayeubDjuhwRT81lH04oXClAtuPgBAUHDE38MDFHhH-Gj2uw9dEI39DNyTvPj1TZxakZU3Lyb_tzz_1y3r4260NZ-xsGV3mPoutd5BvlhOYrQpHIEdVscyvEPlz0CeMOAaNbcUTq4C7aXwpCeBm_n4Dtah6YrX55bUrs5pacMyP7Upt46HTC7y50TBr5JRZIuIAlfWsDThkjdzChWAbbxJ38WcYeZPCEmOSUq3mdqYngWM98_4nh5xUQ)
+
+[13] [PMQ] (https://www.sciencedirect.com/science/article/abs/pii/S0097849318301390)
