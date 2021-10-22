@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 22-10-2021 Reunião (NF, MO, PF)
+- NF, MO, PF : Discussão sobre a PMQ e como fazer um paralelo com a Quantile Quadtree
+
+## To do
+- NF, PF :  Escrita da introdução do paper
+- MO : Pesquisa exploratoria sobre softwares de estatistica de ordem para dados streaming. Compartilhar uma tabela com as informações dos softwares encontrados.
+
 ### 14-10-2021 Reunião (NF, MO, PF)
 - NF, MO, PF : Retorno e apresentação da segunda parte da IC pela FACEP
 
