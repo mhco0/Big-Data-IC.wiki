@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 28-10-2021 Reunião (NF, MO, PF)
+- NF, MO, PF : Apresentação da planilha com os softwares de processamento de dados stream encontrados.
+
+### To do
+- NF, PF : Escrita da introdução do paper
+- MO : Fazer um código simples que carrega os bancos de dados e faz uma consulta de estatistica de ordem com as seguintes ferramentas : Spark, Flink, OpenSearch e Kafka
+
 ### 22-10-2021 Reunião (NF, MO, PF)
 - NF, MO, PF : Discussão sobre a PMQ e como fazer um paralelo com a Quantile Quadtree
 
