@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 4-11-2021 Reunião (NF, MO)
+- NF, MO : Apresentação dos testes iniciais com o Spark e o Flink. 
+
+### To do
+- NF, PF : Escrita da introdução do paper
+- MO : Aprender a usar o ElasticSearch de forma estática. Em seguida, carregar os dados de forma dinâmica. Por fim, realizar os testes com as 3 ferramentas com os diferentes datasets e comparar os tempos. Os testes devem ser simples como o tempo de inserção e consulta por exemplo.
+
 ### 28-10-2021 Reunião (NF, MO, PF)
 - NF, MO, PF : Apresentação da planilha com os softwares de processamento de dados stream encontrados.
 
