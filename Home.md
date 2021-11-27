@@ -1,5 +1,19 @@
 # Diário de Pesquisa 
 
+### 25-11-2021 Reunião (NF, MO, PF)
+- NF, MO, PF : Apresentação do Spark e do ElasticSearch rodando no servidor do CIn. 
+
+### To do
+- NF, PF : Escrita da introdução do paper
+- MO : Rodar e medir as consultas e inserções no Spark e no ElasticSearch. Procurar se existem indices espaciais para o Spark e o ElasticSearch.
+
+### 18-11-2021 Reunião (NF, MO)
+- NF, MO : Apresentação do uso do ElasticSearch com a interface do Kibana com dados estáticos e dinâmicos. 
+
+### To do
+- NF, PF : Escrita da introdução do paper
+- MO : Colocar o Spark e o ElasticSearch localmente no servidor do Cin e realizar as operações de quantil com os dados que foram usados na Quantile Quadtree.
+
 ### 4-11-2021 Reunião (NF, MO)
 - NF, MO : Apresentação dos testes iniciais com o Spark e o Flink. 
 
