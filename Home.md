@@ -1,5 +1,20 @@
 # Diário de Pesquisa 
 
+### 8-12-2021 Reunião (MO, PF)
+- Teste realizado com o ElasticSearch.
+
+### To do
+- Mo : Fazer um teste so do update com o ElasticSearch. Depois fazer o update com as consultas. Verificar a diferença entre fazer as queries entre as inserções e apenas após inserir N pontos. Nossa ideia é criar uma biblioteca parecida que lê um json e processa o dado para a quantile quadtree. No Spark: inserir todos os dados, verificar quanto tempo demora, depois verificar quandto tempo demora para inserir todo mundo e fazer as consultas. Após isso, testar como o insertInto() funciona para verificar se ele permite que o codigo fique mais eficiente.
+
+### To do
+- MO : Verificar apenas o tempo de update do Spark. Fazer a projeção isometrica entre as coordenada do mapa no ElasticSearch
+
+### 1-12-2021 Reunião (MO, PF)
+- Discussão sobre o uso do ElasticSearch e o Spark
+
+### To do
+- MO : Verificar apenas o tempo de update do Spark. Fazer a projeção isometrica entre as coordenada do mapa no ElasticSearch
+
 ### 25-11-2021 Reunião (NF, MO, PF)
 - NF, MO, PF : Apresentação do Spark e do ElasticSearch rodando no servidor do CIn. 
 
