@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+### 16-12-2021 Reunião (MO, NF)
+- Apresentação dos gráficos com os testes completos do ElasticSearch. Demonstração de todos os testes do Spark com suas respectivas justificativas.
+
+### To do
+- MO : Deixar o Spark de lado por enquanto e realizar testes com o MongoDB. Para o teste do quantil, realizar os 4 quantis (25, 50, 75, 100). Medir também a acurácia das consultas para diferentes quantis e para o nosso dataset. No fim, ter o teste do ElasticSearch e do MongoDB com o mesmo dataset e tendo as mesmas consultas com mais pontos.
+
 ### 8-12-2021 Reunião (MO, PF)
 - Teste realizado com o ElasticSearch.
 
