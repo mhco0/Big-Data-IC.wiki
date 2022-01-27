@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+### 27-01-2022 Reunião (MO, NF, PF)
+- Apresentação dos gráficos corrigidos com o boxplot da distribuição do erro do Elastic e da nossa estrutura.
+
+### To do
+- MO : Arrumar a falta do return no quantile do GK. Botar a estrutura para rodar com parâmetros de erro menores para serem comparaveis ao Elasticsearch. Gerar uma tabela ou gráfico em função do erro, memória, velocidade (mostrar os trade-offs, olhar o desenho do caderno para pegar a referencia da tabela). 
+
 ### 13-01-2022 Reunião (MO, NF)
 - Apresentação dos gráficos com os testes completos do MongoDB com suas respectivas justificativas.
 
