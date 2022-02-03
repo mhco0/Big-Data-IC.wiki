@@ -1,5 +1,11 @@
 # Diário de Pesquisa 
 
+### 03-02-2022 Reunião (MO, NF, PF)
+- Apresentação do novo experimento com a taxa de erro menor para os sketchs
+
+### To do
+- MO : Arrumar o metodo do quantile do GK. Ele ainda está falhando. Adicionar o tempo de consulta na tabela dos algoritmos. Fazer o mesmo teste mas agora vendo a influencia de se utilizar sketchs em todas as folhas.
+
 ### 27-01-2022 Reunião (MO, NF, PF)
 - Apresentação dos gráficos corrigidos com o boxplot da distribuição do erro do Elastic e da nossa estrutura.
 
