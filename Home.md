@@ -1,5 +1,16 @@
 # Diário de Pesquisa 
 
+### 10-02-2022 Reunião (MO, NF)
+- Apresentação do GK arrumado e todas os objetivos da semana anterior concluidos. Apresentação das distâncias de [Kullback–Leibler](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence) e [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test#:~:text=The%20Kolmogorov%E2%80%93Smirnov%20statistic%20quantifies,distribution%20functions%20of%20two%20samples) como uma alternativa para sumarizar distribuições semelhantes pelo mesmo sketch. [15].
+
+
+### To do
+- MO: Arrumar os dados da tabela colocando as unidades mais comuns de tempo e memória e mostrando a relação de crescimento com os fatores de trade-off.
+- MO: Para cada sketch fazer a consulta de cdf. cdf(x) = [rank(x) / N]
+- MO: Construir uma função onde dado 2 sketchs a função é capaz de retornar a maior distância entre os pontos da cdf (Kolmogorov-Smirnov). A ideia é distretizar no eixo x escolhendo a resolução de discretização e calculando a cdf de cada ponto do eixo para os dois sketchs e salvando a maior distância.
+- MO: Pegar 2 distribuições Gaussianas diferentes e discretizar o tempo para pegar amostras (# >= 10000) e calcular o valor da distância de KS. Despois fazer esse mesmo calculo para os 4 sketchs e verificar o quanto a distância entre os valores da distribuição utilizando os sketchs muda.
+- MO: Fixar a profundidade 5 na arvore e calcular a distância de Kolmogorov para a configuração de sketchs nas folhas ou em todos os nós e salvar a distância dos pares de todos os sketchs 1 à 1. Verificar se temos números parecidos nos pares. Fazer um sumário (pode ser por boxplot) dessas distâncias . Entender a similaridade das distâncias para concluir se a ideia do pontoeiro para distribuições parecidas vale a pena.
+
 ### 03-02-2022 Reunião (MO, NF, PF)
 - Apresentação do novo experimento com a taxa de erro menor para os sketchs
 
@@ -413,3 +424,5 @@
 [13] [PMQ] (https://www.sciencedirect.com/science/article/abs/pii/S0097849318301390)
 
 [14] [QDS] (https://www.cin.ufpe.br/~nivan/pdfs/qds.pdf)
+
+[15] [KL vs KS] (https://stats.stackexchange.com/questions/9311/kullback-leibler-vs-kolmogorov-smirnov-distance)
