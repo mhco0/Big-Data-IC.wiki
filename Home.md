@@ -1,5 +1,13 @@
 # Diário de Pesquisa 
 
+### 17-02-2022 Reunião (MO, NF, PF)
+- Apresentação das novas features dos sketches e codigo dos experimentos com o algoritmo de Kolmogorov Smirnov.
+
+### To do
+- MO: Pegar 2 distribuições Gaussianas diferentes e discretizar o tempo para pegar amostras (# >= 10000) e calcular o valor da distância de KS. Despois fazer esse mesmo calculo para os 4 sketchs e verificar o quanto a distância entre os valores da distribuição utilizando os sketchs muda. Lembrar de fazer esse calculo para várias distribuições variando o desvio padrão e média em um determinado intervalo para as distribuições gaussianas. Verificar se o erro da cdf não ultrapassa 2 * epsilon.
+- MO: Fixar a profundidade 5 na arvore e calcular a distância de Kolmogorov para a configuração de sketchs nas folhas ou em todos os nós e salvar a distância dos pares de todos os sketchs 1 à 1. Verificar se temos números parecidos nos pares. Fazer um sumário (pode ser por boxplot) dessas distâncias . Entender a similaridade das distâncias para concluir se a ideia do pontoeiro para distribuições parecidas vale a pena.
+
+
 ### 10-02-2022 Reunião (MO, NF)
 - Apresentação do GK arrumado e todas os objetivos da semana anterior concluidos. Apresentação das distâncias de [Kullback–Leibler](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence) e [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test#:~:text=The%20Kolmogorov%E2%80%93Smirnov%20statistic%20quantifies,distribution%20functions%20of%20two%20samples) como uma alternativa para sumarizar distribuições semelhantes pelo mesmo sketch. [15].
 
