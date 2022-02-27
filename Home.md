@@ -1,5 +1,13 @@
 # Diário de Pesquisa 
 
+### 24-02-2022 Reunião (MO, NF, PF)
+- Apresentação dos gráficos do erro da cdf.
+
+### To do 
+- MO: Preencher 2 distribuições dentro dos sketchs e fora deles. Calcular i vakir di KS entre as distribuições e entre os sketches. Verificar o quanto esse valor se distancia.
+- MO: Preencher a quantile quadtree e para um determinado nível de resolução, calcular o KS entre dois pares de retângulos (2-à-2 e sendo esses retângulos todas as subdivisões do região nessa resolução) e comparar com o KS real desses pares. 
+
+
 ### 17-02-2022 Reunião (MO, NF, PF)
 - Apresentação das novas features dos sketches e codigo dos experimentos com o algoritmo de Kolmogorov Smirnov.
 
