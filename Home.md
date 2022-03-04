@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 02-03-2022 Reunião (MO, NF, PF)
+- Apresentação do desenvolvimento da semana com as distribuições da cdf dos sketches.
+
+### To do
+- MO: Para todos os pares 2-à-2 de distribuições variando a mediana e o desvio padrão calcular o KS dentro e fora do sketch. Para todos os póssiveis valores de ks plotar as duas distribuições, uma para os ks's fora dos sketches e outra com eles dentro.
+- MO: Preencher a quantile quadtree e para um determinado nível de resolução, calcular o KS entre dois pares de retângulos (2-à-2 e sendo esses retângulos todas as subdivisões do região nessa resolução) e comparar com o KS real desses pares. 
+
 ### 24-02-2022 Reunião (MO, NF, PF)
 - Apresentação dos gráficos do erro da cdf.
 
