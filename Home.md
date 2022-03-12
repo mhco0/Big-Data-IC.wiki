@@ -1,5 +1,12 @@
 # Diário de Pesquisa 
 
+### 10-03-2022 Reunião (MO, NF, PF)
+- Apresentação da distribuição de todos os valores de KS para os diferentes pares dentro e fora dos sketches.
+
+### To do
+- MO: Fazer a mesma visualização só que agora para a os diferentes níveis da quantile quadtree.
+- MO: Adicionar os valores reais como dataset nos experimentos.(Começar por baixo, pega um mês do dataset dos [taxis amarelos](https://www1.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+
 ### 02-03-2022 Reunião (MO, NF, PF)
 - Apresentação do desenvolvimento da semana com as distribuições da cdf dos sketches.
 
