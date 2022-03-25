@@ -1,5 +1,16 @@
 # Diário de Pesquisa 
 
+### 24-03-2022 Reunião (MO, NF, PF)
+- Apresentação da correção do teste de KS e modelo com os dados dos taxis
+
+### To do
+- MO: Otimizar o teste de KS para uma consulta em log
+- MO: Mudar o código para que tenha pares por nível e do mesmo nível.
+- MO: Mudar a AABB da quantile quadtree para ser só em Nova York, não no mundo todo.
+- MO: Atualizar o teste para que a consulta seja de varias colunas (preço, distância, número de passageiros).
+- MO: Mudar os boxplots para ser em relação a diferência entre o valor real e os valores dos sketches.
+- MO: Após todas as tasks, focar no desenvolvimento do mapa para a visualização dos dados e os bounds da quantile quadtree por nível.
+
 ### 10-03-2022 Reunião (MO, NF, PF)
 - Apresentação da distribuição de todos os valores de KS para os diferentes pares dentro e fora dos sketches.
 
