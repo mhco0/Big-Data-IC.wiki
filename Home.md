@@ -1,5 +1,13 @@
 # Diário de Pesquisa 
 
+### 31-03-2022 Reunião (MO, PF)
+- Apresentação da lista de modelos e atualizações do codigo.
+
+### To do:
+- MO: Para os parâmetros double, discretizar os pontos interessantes
+- MO: Mudar a AABB da quantile quadtree para ser só a cidade de Nova York, não o estado.
+- MO: Focar no desenvolvimento do mapa para a visualização dos dados e os bounds da quantile quadtree por nível.
+
 ### 24-03-2022 Reunião (MO, NF, PF)
 - Apresentação da correção do teste de KS e modelo com os dados dos taxis
 
