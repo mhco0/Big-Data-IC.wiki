@@ -1,5 +1,15 @@
 # Diário de Pesquisa 
 
+### 28-04-2022 Reunião (MO, NF, PF)
+- Apresentação do desenvolvimento da visualização.
+
+### To do:
+- MO: Tirar o fator do 'resolution' por enquanto já que o mapa de NY está fixo.
+- MO: Adicionar o combobox com os valores do header do csv adicionado.
+- MO: Usar o K-Means como cluster.
+- MO: Conseguir fazer com que a aplicação volte desde o inicio. Adicionar um botão de Exit também.
+- MO: Respeitar o aspect ratio quando fizer o resize da janela. 
+
 ### 31-03-2022 Reunião (MO, PF)
 - Apresentação da lista de modelos e atualizações do codigo.
 
