@@ -6,7 +6,7 @@
 ### To do:
 - MO: Tirar o fator do 'resolution' por enquanto já que o mapa de NY está fixo.
 - MO: Adicionar o combobox com os valores do header do csv adicionado.
-- MO: Usar o K-Means como cluster.
+- MO: Usar o K-Means como cluster. Talvez o calculo do centro não fique muito claro, nesse caso implementar o [K-medoids](https://www.geeksforgeeks.org/ml-k-medoids-clustering-with-example/) 
 - MO: Conseguir fazer com que a aplicação volte desde o inicio. Adicionar um botão de Exit também.
 - MO: Respeitar o aspect ratio quando fizer o resize da janela. 
 
