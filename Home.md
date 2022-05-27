@@ -1,4 +1,11 @@
-# Diário de Pesquisa 
+# Diário de Pesquisa
+
+### 26-05-2022 Reunião (MO, NF, PF)
+- Apresentação da nova interface de visualização do Qt.
+
+### To do: 
+- Finalizar o desenvolvimento do K-Medoids. 
+- Tentar encaixar os outros algoritmos de clustering (K-Means, Aglomeração).
 
 ### 28-04-2022 Reunião (MO, NF, PF)
 - Apresentação do desenvolvimento da visualização.
