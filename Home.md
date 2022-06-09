@@ -1,5 +1,14 @@
 # Diário de Pesquisa
 
+### 09-06-2022 Reunião (MO, NF)
+- Apresentação das novas funcionalidades da interface.
+
+### To do:
+- Deixar os retângulos do KS transparentes.
+- Interpolar todos os pontos da distribuição salvando o máximo e o minimo na view.
+- Integrar o [MapBox](https://github.com/mapbox/mapbox-gl-js) ou o [Open Street Map](https://doc.qt.io/qt-5/location-plugin-osm.html) na aplicação.
+- Integrar o [K-means](https://github.com/marcoscastro/kmeans) e o [DBSCAN](https://github.com/CallmeNezha/SimpleDBSCAN).
+
 ### 26-05-2022 Reunião (MO, NF, PF)
 - Apresentação da nova interface de visualização do Qt.
 
