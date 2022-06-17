@@ -1,5 +1,11 @@
 # Diário de Pesquisa
 
+### 16-06-2022 
+
+### To do:
+- Integrar o [K-means](https://github.com/marcoscastro/kmeans) e o [DBSCAN](https://github.com/CallmeNezha/SimpleDBSCAN).
+- Arrumar as funcionalidades da viu agora com o Open Street Map integrado.
+
 ### 09-06-2022 Reunião (MO, NF)
 - Apresentação das novas funcionalidades da interface.
 
