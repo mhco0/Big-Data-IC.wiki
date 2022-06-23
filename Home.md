@@ -1,5 +1,13 @@
 # Diário de Pesquisa
 
+### 23-06-2022 
+- Apresentação da nova interface com a visualização do OSM.
+
+### To do:
+- Integrar o [K-means](https://github.com/marcoscastro/kmeans).
+- Finalizar a apresentação da FACEPE -> [Templates](https://drive.google.com/drive/u/0/folders/1T0L21qSnDQ2BzuB_bH0UTk9qz6qj5uzK).
+- Fazer o biding do C++ com o QML. UL: [Dynamic](https://stackoverflow.com/questions/44943947/qml-dynamic-map-object-creation), [Bind](https://stackoverflow.com/questions/41232999/two-way-binding-c-model-in-qml).
+
 ### 16-06-2022 
 
 ### To do:
