@@ -1,5 +1,11 @@
 # Diário de Pesquisa
 
+### 14-07-2022
+- Apresentação dos clusteres finalizados e discussão sobre reformulação da interface e proposta do tcc.
+
+### To do:
+- Reformular a interface seguindo as instruções do caderno.
+
 ### 23-06-2022 
 - Apresentação da nova interface com a visualização do OSM.
 
