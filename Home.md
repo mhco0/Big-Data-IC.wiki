@@ -1,5 +1,13 @@
 # Diário de Pesquisa
 
+### 21-07-2022
+- Apresentação da mudança da visualização.
+
+### To do:
+- Escrever a proposta do TCC.
+- Finalizar a interface de consulta.
+- Arrumar o scretch da interface.
+
 ### 14-07-2022
 - Apresentação dos clusteres finalizados e discussão sobre reformulação da interface e proposta do tcc.
 
