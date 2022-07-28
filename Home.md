@@ -1,5 +1,14 @@
 # Diário de Pesquisa
 
+### 28-07-2022
+- Apresentação da Interface parcial de consulta
+
+### To do:
+- Finalizar a interface de consulta.
+- Arrumar o scretch da interface.
+- Mudar os sliders da interface por SpinBox
+- Arrumar o tamanho do TabWidget
+
 ### 21-07-2022
 - Apresentação da mudança da visualização.
 
